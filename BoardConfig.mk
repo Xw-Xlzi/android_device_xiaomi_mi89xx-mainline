@@ -4,6 +4,7 @@
 #
 
 USES_DEVICE_XIAOMI_MI89XX := true
+DEVICE_PATH := device/xiaomi/mi89xx-mainline
 
 # Inherit from mainline/qcom-common
 include device/mainline/qcom-common/BoardConfigMainlineQcomCommon.mk
