@@ -49,9 +49,12 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
 BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD := \
     $(BOARD_VENDOR_KERNEL_MODULES_LOAD)
 
-# Recovery kernel modules packaged into recovery ramdisk: use all kernel .ko by default
-# (RECOVERY_KERNEL_MODULES non-empty enables kernel module install into recovery root)
-RECOVERY_KERNEL_MODULES := $(BOARD_VENDOR_KERNEL_MODULES_LOAD)
+RECOVERY_KERNEL_MODULES := \
+    $(strip $(shell cat $(TARGET_DEVICE_PATH)/modprobe/modules.include_dep.basic)) \
+    $(strip $(shell cat $(TARGET_DEVICE_PATH)/modprobe/modules.include_dep.drm)) \
+    $(BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD)
+SYSTEM_KERNEL_MODULES := \
+    $(strip $(shell cat $(TARGET_DEVICE_PATH)/modprobe/modules.include.system))
 
 # Partition sizes for non-dynamic layout:
 # physical userdata -> mounted as /system (large, for GSI)
