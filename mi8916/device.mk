@@ -113,8 +113,7 @@ PRODUCT_PACKAGES += \
     init.mi8916.rc \
     init.recovery.mi8916.rc \
     ueventd.mi8916.rc \
-    modules.load.normal \
-    all_symlink_firmware_mi8916
+    modules.load.normal
 
 # Firmware links (if symlink creation supported, skip for LOS20 - keep dir only)
 # Overlays
