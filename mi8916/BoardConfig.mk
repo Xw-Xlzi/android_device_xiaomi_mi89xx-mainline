@@ -11,9 +11,7 @@ include device/xiaomi/mi89xx-mainline/BoardConfig.mk
 # A/B (non-AB device)
 AB_OTA_UPDATER := false
 BOARD_USES_RECOVERY_AS_BOOT := false
-PRODUCT_USE_DYNAMIC_PARTITIONS := false
 BOARD_USES_METADATA_PARTITION := false
-BOARD_SUPER_PARTITION_SIZE := 0
 
 # Boot parameters
 BOARD_KERNEL_CMDLINE += \
