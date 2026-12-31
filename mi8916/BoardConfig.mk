@@ -32,10 +32,10 @@ TARGET_KERNEL_CONFIG := \
     android-recommended.config \
     wt88047_los20.config
 
-# 5.15 kernel builds fine with clang (LOS20 default). Keep LLVM binutils disabled for older binutils compat.
+# 5.15 kernel builds with clang + LLVM binutils without host gcc (LOS20 PATH is hermetic)
 TARGET_KERNEL_CLANG_COMPILE := true
-TARGET_KERNEL_LLVM_BINUTILS := false
-KERNEL_NO_GCC := false
+TARGET_KERNEL_LLVM_BINUTILS := true
+TARGET_KERNEL_NO_GCC := true
 
 # Kernel modules - installed to vendor (all built modules go into /vendor/lib/modules)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := \
