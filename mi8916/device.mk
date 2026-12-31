@@ -70,6 +70,7 @@ PRODUCT_PACKAGES := $(filter-out \
     android.hardware.bluetooth-service.default \
     audio.usbv2.default \
     dlkm_loader \
+    toolbox_vendor \
     android.hardware.light-service.lineage \
     tinycap2 tinymix2 tinypcminfo2 tinyplay2 \
     suspend_blocker \
