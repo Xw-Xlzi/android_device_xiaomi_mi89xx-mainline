@@ -128,3 +128,9 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := false
 PRODUCT_SOONG_NAMESPACES += \
     $(TARGET_DEVICE_PATH) \
     kernel/mainline/configs
+
+# No OMX codecs on this device (silences core_64_bit_only warning)
+TARGET_SUPPORTS_OMX_SERVICE := false
+
+# Hardware video codec: MSM8916 Venus via v4l2_codec2 (Codec2 HIDL 1.2)
+TARGET_MEDIA_C2_HAL := v4l2_codec2
