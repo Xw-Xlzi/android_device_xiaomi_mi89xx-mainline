@@ -1,14 +1,23 @@
 [
   {
     "repository": "android_device_mainline_qcom-common",
-    "target_path": "device/mainline/qcom-common"
+    "target_path": "device/mainline/qcom-common",
+    "branch": "lineage-20"
   },
   {
     "repository": "android_external_lk2nd",
-    "target_path": "external/lk2nd"
+    "target_path": "external/lk2nd",
+    "branch": "lineage-20"
   },
-  { 
+  {
     "repository": "android_kernel_mainline_configs",
-    "target_path": "kernel/mainline/configs"
+    "target_path": "kernel/mainline/configs",
+    "branch": "lineage-20"
+  },
+  {
+    "repository": "linux",
+    "target_path": "kernel/xiaomi/mi8916-mainline",
+    "branch": "lineage-20",
+    "remote": "github-xw"
   }
 ]

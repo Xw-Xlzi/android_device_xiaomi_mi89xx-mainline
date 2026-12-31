@@ -3,16 +3,15 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-install_symlink {
-    name: "symlink_firmware_mi8916_WCNSS_qcom_wlan_nv.bin",
+mkdir {
+    name: "mi8916_vendor_firmware_wlan_prima_mountpoint",
+    dir: "firmware/wlan/prima",
     vendor: true,
-    installed_location: "firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin",
-    symlink_target: "/mnt/vendor/persist/WCNSS_qcom_wlan_nv.bin",
 }
 
 phony {
     name: "all_symlink_firmware_mi8916",
     required: [
-        "symlink_firmware_mi8916_WCNSS_qcom_wlan_nv.bin",
+        "mi8916_vendor_firmware_wlan_prima_mountpoint",
     ],
 }

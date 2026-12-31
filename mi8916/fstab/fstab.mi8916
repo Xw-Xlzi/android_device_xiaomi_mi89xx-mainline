@@ -13,9 +13,6 @@
 # Firmware
 /dev/block/by-name/modem /vendor/firmware_mnt vfat ro,context=u:object_r:firmware_file:s0,shortname=lower,uid=1000,gid=1000,dmask=227,fmask=337 defaults
 
-# Metadata
-/dev/block/by-name/oem /metadata ext4 nodev,noatime,nosuid,discard,data=journal,commit=1 check,formattable,first_stage_mount,metadata_csum
-
 # Misc
 /dev/block/by-name/misc /misc emmc defaults defaults
 
@@ -25,18 +22,18 @@
 # Recovery
 /dev/block/by-name/recovery /recovery emmc defaults defaults
 
-# System
+# System: physical userdata partition
 /dev/block/by-name/userdata /system ext4 noatime,ro first_stage_mount
+
+# Vendor: physical vendor partition
+/dev/block/by-name/vendor /vendor ext4 noatime,ro first_stage_mount
 
 # USB
 /devices/platform/soc@0/78d9000.usb/*/usb* auto auto defaults voldmanaged=usb:auto,noemulatedsd
 
-# Userdata
-/dev/block/platform/soc@0/7864900.mmc/mmcblk1 /data ext4 nodev,noatime,nosuid,discard latemount,wait,check,quota,formattable
-/dev/block/platform/soc@0/7864900.mmc/mmcblk1 /data f2fs nodev,noatime,nosuid,discard,reserve_root=32768 latemount,wait,check,quota,formattable
-
-# Vendor
-/dev/block/by-name/system /vendor ext4 noatime,ro first_stage_mount
+# Userdata (/data): physical system partition
+/dev/block/by-name/system /data ext4 nodev,noatime,nosuid,discard latemount,wait,check,formattable
+/dev/block/by-name/system /data f2fs nodev,noatime,nosuid,discard,reserve_root=32768 latemount,wait,check,formattable
 
 # ZRAM
 /dev/block/zram0 none swap defaults zramsize=50%

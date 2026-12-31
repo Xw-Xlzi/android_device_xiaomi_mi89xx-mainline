@@ -7,5 +7,10 @@ prebuilt_etc {
     name: "fstab.mi8916",
     src: "fstab.mi8916",
     vendor: true,
-    ramdisk_available: true,
+}
+
+prebuilt_etc {
+    name: "fstab.mi8916",
+    src: "fstab.mi8916",
+    ramdisk: true,
 }

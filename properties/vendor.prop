@@ -1,0 +1,3 @@
+# Media codec defaults to OMX on Android 13 until C2 is brought up
+media.c2.hal.selection=omx
+debug.c2.use_dmabufheaps=0
