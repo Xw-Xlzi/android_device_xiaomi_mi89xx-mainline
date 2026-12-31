@@ -32,6 +32,9 @@ TARGET_KERNEL_CONFIG := \
     android-recommended.config \
     wt88047_los20.config
 
+# Build only the wt88047 DTB so dtb.img contains a single DTB (lk2nd expects this for mainline DTBs)
+TARGET_KERNEL_DTB := qcom/msm8916-wingtech-wt88047.dtb
+
 # 5.15 kernel builds with clang + LLVM binutils without host gcc (LOS20 PATH is hermetic)
 TARGET_KERNEL_CLANG_COMPILE := true
 TARGET_KERNEL_LLVM_BINUTILS := true
