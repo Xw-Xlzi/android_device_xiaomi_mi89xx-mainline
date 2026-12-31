@@ -3,6 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+TARGET_DEVICE_PATH := device/xiaomi/mi89xx-mainline/mi8916
+
 # Inherit from parent
 include device/xiaomi/mi89xx-mainline/BoardConfig.mk
 
