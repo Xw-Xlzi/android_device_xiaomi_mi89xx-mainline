@@ -110,6 +110,7 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-1024-dalvik-heap.mk)
 # Init & fstab
 PRODUCT_PACKAGES += \
     fstab.mi8916 \
+    fstab.mi8916.ramdisk \
     init.mi8916.rc \
     init.recovery.mi8916.rc \
     ueventd.mi8916.rc \
