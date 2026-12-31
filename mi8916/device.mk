@@ -70,12 +70,18 @@ PRODUCT_PACKAGES := $(filter-out \
     android.hardware.bluetooth-service.default \
     audio.usbv2.default \
     dlkm_loader \
-    toolbox_vendor \
     android.hardware.light-service.lineage \
     tinycap2 tinymix2 tinypcminfo2 tinyplay2 \
     suspend_blocker \
     ts_vkeys ts_vkeys_recovery, \
     $(PRODUCT_PACKAGES))
+
+# VINTF fragments for audio/composer + FCM level 7 thermal HAL
+PRODUCT_PACKAGES += \
+    manifest_mainline_common_audio-hal_tinyhal.xml \
+    manifest_mainline_common_graphics-composer-hal_drm_hwcomposer_libhardware.xml \
+    android.hardware.thermal@2.0-service.mock \
+    toolbox_vendor
 
 # Graphics properties (minigbm + drm hwcomposer + Mesa freedreno)
 PRODUCT_VENDOR_PROPERTIES += \
