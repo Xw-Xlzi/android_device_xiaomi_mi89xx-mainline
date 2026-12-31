@@ -94,4 +94,3 @@ BOARD_USES_RECOVERY_AS_BOOT := false
 AB_OTA_UPDATER := false
 
 # Do not enforce kernel FCM requirements (mainline 5.15)
-PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
