@@ -29,7 +29,7 @@
 /dev/block/by-name/vendor /vendor ext4 noatime,ro first_stage_mount
 
 # USB
-/devices/platform/soc@0/78d9000.usb/*/usb* auto auto defaults voldmanaged=usb:auto,noemulatedsd
+/devices/platform/soc/78d9000.usb/*/usb* auto auto defaults voldmanaged=usb:auto,noemulatedsd
 
 # Userdata (/data): physical system partition
 /dev/block/by-name/system /data ext4 nodev,noatime,nosuid,discard latemount,wait,check,formattable
